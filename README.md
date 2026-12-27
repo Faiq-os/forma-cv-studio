@@ -2,7 +2,7 @@
 
 Forma is a free, browser-based editor for creating and styling resumes and CVs. It provides a step-by-step form, a live document preview, and design controls so people can shape a polished draft without starting from a blank page.
 
-**Use Forma:** [faiq-os.github.io/folio-cv-studio](https://faiq-os.github.io/folio-cv-studio/)
+**Use Forma:** [faiq-os.github.io/forma-cv-studio](https://faiq-os.github.io/forma-cv-studio/)
 
 ## Features
 
@@ -51,4 +51,4 @@ The public site is hosted with GitHub Pages from this repository. Updates to `in
 
 ## Feedback
 
-For a bug report or feature idea, [open a GitHub issue](https://github.com/Faiq-os/folio-cv-studio/issues).
+For a bug report or feature idea, [open a GitHub issue](https://github.com/Faiq-os/forma-cv-studio/issues).
