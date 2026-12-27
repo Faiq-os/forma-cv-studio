@@ -9,11 +9,13 @@ Forma is a free, browser-based editor for creating and styling resumes and CVs. 
 - Create a focused resume or a comprehensive CV draft.
 - Add personal details, a profile photo, summary, experience, education, and skills.
 - Preview changes beside the editor as you work.
-- Choose from 12 layouts, 30 color palettes, and 25 heading/body font pairings.
+- Choose from 20 layouts, 30 color palettes, and 25 heading/body font pairings.
 - Search the included font pairings or enter another Google Font name.
 - Browse themes by style, industry, color, ATS support, and favorites.
 - Adjust typography and spacing, or use Surprise me to explore a combination.
 - Automatically save drafts in the current browser and export resume data as JSON.
+- Import a previously exported Forma JSON file.
+- Print a clean A4 resume preview or save it as a PDF from the browser print dialog.
 - Use the responsive interface on desktop or mobile.
 
 ## Run locally
@@ -39,7 +41,9 @@ Use **Export JSON** to save a copy of the current resume data. Clearing browser 
 
 ## Current status
 
-Forma is a static editor and live-preview prototype. It does not currently generate PDF files, offer server-side storage, or provide user accounts. The preview is HTML text and is not yet a print-ready PDF export.
+PDF saving uses the browser's print dialog, so choose **Save as PDF** there. The exported document keeps selectable text. Server-side PDF generation is not included yet.
+
+AI writing suggestions, user accounts, and cloud storage are planned with OpenAI and Supabase. They need a Supabase project and a server-side OpenAI key before they can be enabled. Keep the OpenAI key out of the public HTML and Git history.
 
 ## Deployment
 
